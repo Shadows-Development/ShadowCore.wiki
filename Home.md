@@ -14,7 +14,7 @@ ShadowCore is made for developers who want a **modular** and **extensible** bot 
 
 ## 🌟 Features
 - 🚀 **Modular Command System** - Auto-loads commands from categorized folders.
-- 🎛 **Dynamic Button & Menu Handling** - Supports dynamic custom IDs (`feature:action:{id}`). **W.I.P.**
+- 🎛 **Dynamic Button & Menu Handling** - Supports dynamic custom IDs (`feature:action:{id}`).
 - 🛠 **Middleware Support** - Allows pre/post-execution logic for commands.
 - ⏳ **Rate Limiting & Cooldowns** - Prevents spam and abuse.
 - 🌐 **API Utility with Axios** - Simplifies external API requests.
