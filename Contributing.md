@@ -7,13 +7,13 @@ git clone https://github.com/your-username/ShadowCore.git
 ```
 3.  **Create a new branch**:
 ```bash
-git checkout -b feature-branch
+git checkout -b feat/branch
 ```
 4.  **Make Changes** and **commit** them:
 ```bash
 git commit -m "feat: Add new feature"
 ```
-5.  **git push origin feature-branch**:
+5.  **git push origin feat/branch**:
 ```bash
 git push origin feature-branch
 ```
